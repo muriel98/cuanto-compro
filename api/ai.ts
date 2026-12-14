@@ -1,4 +1,4 @@
-import { handleAiRequest } from '../server/ai'
+import { handleAiRequest } from '../server/ai.js'
 
 export default {
   fetch(request: Request): Promise<Response> {
