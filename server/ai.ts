@@ -11,9 +11,9 @@ import {
   type AiResponse,
   type ExplainContext,
   type InterpretContext,
-} from '../src/ai/contract'
-import { validateCorrection } from '../src/ai/validate'
-import { createRateLimiter, type RateLimiter } from './rateLimit'
+} from '../src/ai/contract.js'
+import { validateCorrection } from '../src/ai/validate.js'
+import { createRateLimiter, type RateLimiter } from './rateLimit.js'
 
 export interface AiEnv {
   ANTHROPIC_API_KEY?: string
