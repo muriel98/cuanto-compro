@@ -12,8 +12,7 @@
     "noFallthroughCasesInSwitch": true,
     "isolatedModules": true,
     "skipLibCheck": true,
-    "noEmit": true,
-    "types": ["vite/client", "node"]
+    "noEmit": true
   },
   "include": ["src", "scripts", "server", "api", "vite.config.ts"]
 }
