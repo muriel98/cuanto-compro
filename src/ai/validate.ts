@@ -1,5 +1,5 @@
 import type { FactorKey } from '../types'
-import { FACTOR_KEYS, FACTOR_MAX, FACTOR_MIN } from './contract'
+import { FACTOR_KEYS, FACTOR_MAX, FACTOR_MIN } from './contract.js'
 
 export interface ValidCorrection {
   factor: FactorKey
